@@ -22,7 +22,7 @@ os.environ["PYTHONHASHSEED"] = "42"
 random.seed(42)
 np.random.seed(42)
 
-from src.m_utilis.p_disjoint_split import protein_disjoint_split
+from src.utilis.p_disjoint_split import protein_disjoint_split
 
 def pick_thr_by_f1(
     y_true:np.ndarray,
